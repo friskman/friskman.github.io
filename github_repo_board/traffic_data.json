@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:17:06.295680",
+  "fetched_at": "2026-12-15T15:11:39.394728",
   "repositories": [
     {
       "name": "friskman.github.io",
@@ -2349,16 +2349,6 @@
         "uniques": 0,
         "views": [
           {
-            "timestamp": "2026-11-28T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-29T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
             "timestamp": "2026-11-30T00:00:00Z",
             "count": 0,
             "uniques": 0
@@ -2417,23 +2407,23 @@
             "timestamp": "2026-12-11T00:00:00Z",
             "count": 0,
             "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-12T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-13T00:00:00Z",
+            "count": 0,
+            "uniques": 0
           }
         ]
       },
       "clones": {
-        "count": 3,
-        "uniques": 3,
+        "count": 5,
+        "uniques": 5,
         "clones": [
-          {
-            "timestamp": "2026-11-28T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
-          {
-            "timestamp": "2026-11-29T00:00:00Z",
-            "count": 0,
-            "uniques": 0
-          },
           {
             "timestamp": "2026-11-30T00:00:00Z",
             "count": 0,
@@ -2491,6 +2481,16 @@
           },
           {
             "timestamp": "2026-12-11T00:00:00Z",
+            "count": 2,
+            "uniques": 2
+          },
+          {
+            "timestamp": "2026-12-12T00:00:00Z",
+            "count": 0,
+            "uniques": 0
+          },
+          {
+            "timestamp": "2026-12-13T00:00:00Z",
             "count": 2,
             "uniques": 2
           }
